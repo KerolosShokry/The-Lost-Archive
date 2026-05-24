@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lost Archive | Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scanlines"></div>
+
+    <div class="terminal-container">
+        <div id="output"></div>
+        <div id="input-area" style="display: none;">
+            <span class="prompt">> IDENTIFY YOURSELF: </span>
+            <input type="text" id="user-input" autofocus autocomplete="off">
+        </div>
+    </div>
+
+    <div id="menu-wrapper">
+        <div id="main-menu">
+            <div class="terminal-header">
+                == The Lost Archive: Egypt's Ruined Records ==
+            </div>
+            <div class="menu-layout">
+                <div class="sidebar">
+                    <button class="menu-btn active" onclick="navigate('home', this)">[1] MAIN LOG</button>
+                    <button class="menu-btn" onclick="navigate('archives', this)">[2] LOST ARCHIVES</button>
+                    <button class="menu-btn" onclick="navigate('map', this)">[3] THE LOST MAP</button>
+                    <button class="menu-btn" onclick="navigate('status', this)">[4] ADMIN STATUS</button>
+                </div>
+                <div class="content-area">
+                    <div id="menu-content">
+                        <h2>> WELCOME TO THE RECOVERY TERMINAL</h2>
+                        <p>This terminal contains encrypted data regarding ruined Egyptian heritage sites. Select an option from the left to begin retrieval.</p>
+                        <p class="blink-text">Awaiting input...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

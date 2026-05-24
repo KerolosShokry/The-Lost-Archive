@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lost Archive | Pyramid Dossier</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+body {
+            /* غيرنا height لـ min-height عشان الصفحة تتمدد براحتها مع طول الكود */
+            background: radial-gradient(circle, #132213 0%, #040904 65%, #000000 100%) !important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; 
+            padding: 40px 20px; /* زودنا المسافة فوق وتحت عشان الكارد ميتزنقش */
+            box-sizing: border-box;
+            overflow-y: auto !important; /* دي بتجبر المتصفح يفتح الـ Scroll الرأسي فوراً */
+        }
+.dossier-card {
+            width: 800px;
+            max-width: 95%;
+            border: 2px solid #18f417;
+            padding: 30px;
+            background-color: rgba(10, 10, 10, 0.93);
+            box-shadow: 0 0 15px rgba(24, 244, 23, 0.3);
+            box-sizing: border-box;
+            margin: auto; /* بتضمن السنترة العمودية والأفقية النظيفة */
+        }
+        .back-btn {
+            background: transparent;
+            border: 1px solid #18f417;
+            color: #18f417;
+            padding: 8px 15px;
+            font-family: inherit;
+            cursor: pointer;
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .back-btn:hover {
+            background-color: #18f417;
+            color: #0a0a0a;
+            box-shadow: 0 0 10px #18f417;
+            font-weight: bold;
+        }
+        .ascii-art {
+            font-family: monospace;
+            white-space: pre;
+            color: #18f417;
+            text-shadow: 0 0 5px #18f417;
+            line-height: 1.2;
+            font-size: 0.85rem;
+            background: rgba(24, 244, 23, 0.02);
+            padding: 15px;
+            border: 1px dashed #18f417;
+            margin: 20px 0;
+            overflow-x: auto;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scanlines"></div>
+
+    <div class="dossier-card">
+        <h1 style="border-bottom: 2px dashed #18f417; padding-bottom: 10px; font-size: 1.8rem;">> DECRYPTED FILE: PYRAMID OF RADJEDEF</h1>
+        
+        <p style="margin-top: 20px;"><strong>[DATABASE INDEX]:</strong> VAL_FILE_03</p>
+        <p><strong>[HISTORICAL STATUS]:</strong> <span style="background-color: #e67e22; color: #fff; padding: 0 5px; font-weight: bold;">SCAVENGED / RUINED</span></p>
+        <p><strong>[DESTRUCTION CAUSE]:</strong> Intense Roman-era stone quarrying and looting over centuries.</p>
+        <p><strong>[COORDINATES]:</strong> 30.0321° N, 31.0743° E</p>
+        
+<div style="text-align: center; width: 100%;">
+            <pre class="ascii-art" style="text-align: left; display: inline-block; font-size: 0.95rem; line-height: 1.1; margin: 20px auto;">
+               .
+              /=\\
+             /===\\ \\
+            /=====\\' \\
+           /=======\'' \\
+          /=========\ ' '\\
+         /===========\''   \\
+        /=============\ ' '  \\
+       /===============\  ''  \\
+      /=================\' ' ' ' \\
+     /===================\' ' '  ' \\
+    /=====================\' '   ' ' \\
+   /=======================\  '   ' /
+  /=========================\   ' /
+ /===========================\'  /
+/=============================\/
+            </pre>
+        </div>
+
+        <div style="border: 1px solid #18f417; padding: 15px; background-color: rgba(24, 244, 23, 0.05);">
+            <p><strong>> RECONNAISSANCE REPORT:</strong></p>
+            <p style="color: rgba(24, 244, 23, 0.8); line-height: 1.6; font-size: 1.05rem; margin: 0;">
+                Commonly known as the 'Lost Pyramid' located at Abu Rawash. Built by Pharaoh Radjedef, the son and successor of Khufu. Originally, its exterior was coated in high-quality, expensive red granite, and it was intended to match or exceed the beauty of Giza's monuments. 
+                <br><br>
+                The structure became a massive quarry during the Roman Empire, where its stones were looted for other projects. Currently, only the deep foundational trenches and the subterranean burial chambers remain visible to satellite imaging.
+            </p>
+        </div>
+
+        <a href="index.html" class="back-btn">[<] RETURN TO TERMINAL</a>
+    </div>
+
+</body>
+</html>
