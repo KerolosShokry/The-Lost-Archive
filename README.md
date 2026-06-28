@@ -3,7 +3,7 @@
 An experimental project built to test AI-assisted development in creating interactive retro interfaces. I acted as the system architect—defining the concept, guiding the AI through prompt engineering for the technical layout and ASCII arts, debugging the CSS core, and managing the complete deployment.
 
 ## 🚀 Live Demo
-Check out the live terminal here: [The Lost Archive](https://the-lost-archive.netlify.app/)
+Check out the live terminal here: [The Lost Archive](https://the-lost-archive-eg.vercel.app/)
 
 ## 🛠️ Tech Stack & Workflow
 * **Concept & Design:** Fallout / Retro CRT Terminal layout inspired by classic sci-fi databases.
